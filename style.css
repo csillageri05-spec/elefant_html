@@ -1,0 +1,54 @@
+#tarolo {
+  width: 600px;
+  background-color: whitesmoke;
+  align-content: center;
+  
+}
+body {
+   margin: 0;
+   padding: 0;
+  background-image: url(kepek/hatterem3.jpg);
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: #272f32;
+}
+#eli {
+  width: 600px;
+  background-color: whitesmoke;
+  padding: 10px;
+  align-items: center;
+  gap: 10px;
+}
+#eli img {
+  border: 1px solid gray;
+  padding: 2px;
+  margin-right: 10px;
+  width: 100px;
+  height: auto;
+}
+#elefant {
+  width: 600px;
+  background-color: whitesmoke;
+  padding: 10px;
+  align-items: center;
+  gap: 10px;
+}
+#elefant img {
+  border: 1px solid gray;
+  padding: 2px;
+  margin-right: 10px;
+  width: 100px;
+  height: auto;
+}
+h1 {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: 20px;
+  text-align: center;
+  
+}
+.bal{
+  float: left;
+}
+.jobb{
+  float: right;
+}
+
